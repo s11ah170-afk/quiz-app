@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ラグビークイズ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- スタート画面 -->
+    <div id="screen-start" class="screen active">
+      <div class="logo">🏉</div>
+      <h1>ラグビークイズ</h1>
+      <p class="subtitle">ラグビーの知識を試そう！<br>全5問・4択形式</p>
+      <button id="btn-start" class="btn btn-primary">スタート</button>
+    </div>
+
+    <!-- クイズ画面 -->
+    <div id="screen-quiz" class="screen">
+      <div class="progress-bar-wrap">
+        <div id="progress-bar" class="progress-bar"></div>
+      </div>
+      <div class="question-meta">
+        <span id="question-number">問題 1 / 5</span>
+        <span id="score-display">スコア: 0</span>
+      </div>
+      <div id="question-text" class="question-text"></div>
+      <div id="choices" class="choices"></div>
+      <div id="feedback" class="feedback hidden"></div>
+      <button id="btn-next" class="btn btn-primary hidden">次の問題へ</button>
+    </div>
+
+    <!-- 結果画面 -->
+    <div id="screen-result" class="screen">
+      <div class="result-icon" id="result-icon"></div>
+      <h2 id="result-title"></h2>
+      <p id="result-score" class="result-score"></p>
+      <p id="result-message" class="result-message"></p>
+      <div id="result-detail" class="result-detail"></div>
+      <button id="btn-retry" class="btn btn-primary">もう一度挑戦</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
